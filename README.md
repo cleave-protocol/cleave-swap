@@ -1,6 +1,6 @@
 # Cleave for Agents: token swaps, cross-chain swaps and gas top-ups
 
-[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/cleave-protocol/cleave-swap) [![mcptry](https://mcptry.com/badge/fi.cleave/swap)](https://mcptry.com/servers/fi.cleave/swap)
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/cleave-protocol/cleave-swap) [![mcptry](https://mcptry.com/badge/fi.cleave/swap)](https://mcptry.com/servers/fi.cleave/swap) [![MCP Badge](https://lobehub.com/badge/mcp/cleave-protocol-cleave-swap)](https://lobehub.com/mcp/cleave-protocol-cleave-swap)
 
 Swaps, bridges and gas top-ups on Ethereum, Arbitrum, Base, BNB Chain, Polygon and Optimism. cleave_plan_swap returns unsigned calls and states the outcome kind first: an exact amount or one that can vary; with a swap on arrival, the requested token or, possibly, a named fallback token; and where a transfer can go unfilled, a possible refund of the bridged token on the source chain, which can take hours or longer and may not happen. cleave_get_gas offers orders for native gas to a wallet that holds USDC but no gas, with one USDC authorization to sign. cleave_track_swap reports progress the same way on every route; cleave_find_token resolves symbols and flags look-alikes. Routes that need a claim step are left out. No API key; your wallet signs.
 
